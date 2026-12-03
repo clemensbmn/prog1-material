@@ -8,6 +8,7 @@ func ExampleLongestOddRun() {
 	fmt.Println(LongestOddRun([]int{1, 3, 5, 7}))
 	fmt.Println(LongestOddRun([]int{1, 2, 3, 5, 7, 8, 9}))
 	fmt.Println(LongestOddRun([]int{1, 3, 5, 2, 7, 9}))
+	fmt.Println(LongestOddRun([]int{1, 3, 5, 2, 7, 9, 2, 3, 1, 5, 9, 7}))
 
 	// Output:
 	// 1
@@ -15,5 +16,6 @@ func ExampleLongestOddRun() {
 	// 4
 	// 3
 	// 3
+	// 5
 
 }

@@ -30,5 +30,16 @@ ZUSATZBEDINGUNG: Die Funktion muss rekursiv sein.
 //}
 
 func LongestOddRun(list []int) int {
-	return 0
+	longest, current := 0, 0
+	for _, n := range list {
+		if n%2 != 0 {
+			current++
+			if current > longest {
+				longest = current
+			}
+		} else {
+			current = 0
+		}
+	}
+	return longest
 }
