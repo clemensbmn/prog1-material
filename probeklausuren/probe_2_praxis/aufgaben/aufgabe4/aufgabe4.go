@@ -14,5 +14,23 @@ package aufgabe4
 // hinteren Werte ihr letztes Element verwendet werden.
 // Für leere Listen soll für die Berechnung ggf. 0 verwendet werden.
 func ElementSums(l1, l2 []int) []int {
-	return []int{}
+	result := []int{}
+
+	max := len(l1)
+	if len(l2) > max {
+		max = len(l2)
+	}
+	current1 := 0
+	current2 := 0
+
+	for i := 0; i < max; i++ {
+		if i < len(l1) {
+			current1 = l1[i]
+		}
+		if i < len(l2) {
+			current2 = l2[i]
+		}
+		result = append(result, current1+current2)
+	}
+	return result
 }
