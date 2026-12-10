@@ -13,6 +13,6 @@ package aufgabe4
 // in der ursprünglichen Reihenfolge am Ende angehängt werden.
 func Interleave(l1, l2 []int) []int {
 	result := []int{}
-	// TODO
+
 	return result
 }

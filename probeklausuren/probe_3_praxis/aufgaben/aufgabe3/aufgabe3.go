@@ -13,5 +13,19 @@ package aufgabe3
 func CountPalindromes(list []string) int {
 	result := 0
 
+	// Den string el umdrehen, damit man ihn vergleichen kann.
+
+	for _, el := range list {
+		el_rev := ""
+		for i := range el {
+			el_rev += string(el[len(el)-1-i])
+		}
+		//wenn el ein Palindrom ist,...
+		if el == el_rev {
+			result++
+
+		}
+	}
+
 	return result
 }
