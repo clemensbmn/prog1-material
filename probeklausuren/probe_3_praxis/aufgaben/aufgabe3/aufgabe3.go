@@ -12,6 +12,6 @@ package aufgabe3
 // Der leere String gilt ebenfalls als Palindrom.
 func CountPalindromes(list []string) int {
 	result := 0
-	// TODO
+
 	return result
 }
