@@ -12,6 +12,21 @@ package aufgabe6
 // und zwar in der Reihenfolge ihres ersten Vorkommens in list.
 func Duplicates(list []int) []int {
 	result := []int{}
-	// TODO
+	for _, el := range list {
+		if Count(list, el) > 1 && Count(result, el) == 0 {
+			result = append(result, el)
+		}
+
+	}
+	return result
+}
+
+func Count(list []int, x int) int {
+	result := 0
+	for _, el := range list {
+		if el == x {
+			result++
+		}
+	}
 	return result
 }
